@@ -3,7 +3,7 @@
 Juego de palabras y deducción social diseñado para médicos, internos y estudiantes de medicina. Funciona en un solo celular (*pass-and-play*), sin necesidad de crear cuentas, instalar apps ni usar servidor.
 
 ## ▶️ Jugar en línea (enlace directo)
-**[Abrir Impostor Médico](https://bardock2594.github.io/Impostor-Nedico/)**
+**[Abrir Impostor Médico](https://bardock2594.github.io/Impostor-medico/)**
 
 ## 📥 Versión descargable (para celular sin internet)
 La app incluye un botón **Descargar** (📥) en la esquina superior derecha para guardar el juego como un archivo local (`impostor_medico_offline.html`).
